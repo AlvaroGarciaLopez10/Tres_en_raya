@@ -6,7 +6,7 @@ import Board from './Board';
 import Reset from './Reset';
 
 
-const PLAYERRX = "Player 1 - Xs";
+const PLAYERX = "Player 1 - Xs";
 const PLAYER0 = "Player 2 - 0s";
 
 function App() {
