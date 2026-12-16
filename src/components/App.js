@@ -29,7 +29,7 @@ function App() {
       setTurn(myjson.turn);
       setValues(myjson.values);
       setMoves(myjson.moves);
-
+      setLoading(false);   
     }
     fetchData();
   }, [])
@@ -42,7 +42,7 @@ function App() {
     setTurn(turn===PLAYERX ? PLAYER0 : PLAYERX);
     setValues(valuesCopy);
     setMoves(moves=>moves+1);
-    setLoading(false);
+    
   }
 
   function resetClick(){
